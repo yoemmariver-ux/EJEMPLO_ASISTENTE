@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080d1c">
+<title>Nova · Asistente de Informática</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div id="orb" class="orb" aria-hidden="true"></div>
+    <div class="id">
+      <h1>Nova</h1>
+      <p id="estado">En línea</p>
+    </div>
+    <button id="voz" class="icono" aria-pressed="true" aria-label="Activar o silenciar la voz">🔊</button>
+  </header>
+  <section id="chat" class="chat" aria-live="polite"></section>
+  <div id="sugerencias" class="chips"></div>
+  <div class="barra">
+    <button id="mic" class="icono mic" aria-label="Hablar">🎤</button>
+    <input id="texto" type="text" placeholder="Escribí tu pregunta" autocomplete="off" aria-label="Tu pregunta">
+    <button id="enviar" class="enviar">Enviar</button>
+  </div>
+</main>
+<script src="asistente.js"></script>
+</body>
+</html>
